@@ -17,4 +17,5 @@
 | 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | 😴       | 😴           |
 | 10   | hackeo |   Diego Ocaranza, Itzel Gutierrez, Noemi Cobarruvias y Alan Chavez    | 😴       | 😴           |
 | 11   |GitHub |Avalos Ricardo, Silva Izael, Tellez Javier,Vazquez Kevin|https://github.com/PFLC/AprendoGit/wiki/GitHUB-wiki.MD | 😴           |
-| 12   | Tipos de Danza | Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania          | 😴   
+| 12   | Tipos de Danza | Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania          | 😴 
+| 13   | SinTema | SinTema| 😴 | 😴      
