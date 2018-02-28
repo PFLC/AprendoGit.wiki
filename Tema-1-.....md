@@ -42,5 +42,27 @@ En cuanto al ajolote, la UNAM tiene tres refugios en espacios con un ambiente co
 
 La UNAM acepta la participación de voluntarios "comprometidos" para cuidarlos y participar en proyectos de campo, ya que tiene planes para establecer otros 10 refugios, aunque lo ideal es que este animal puedan vivir en su hábitat natural.
 
-Ayala Azcárraga aclara que los animales que están en los refugios son valiosos pero en ellos se reduce la variabilidad genética, por lo que su extinción en su hábitat natural implicaría que México solo tendría el equivalente a un acuario con ajolotes.
+Ayala Azcárraga aclara que los animales que están en los refugios son valiosos pero en ellos se reduce la variabilidad genética, por lo que su extinción en su hábitat natural implicaría que México solo tendría el equivalente a un acuario con ajolotes. 
+
+# ¿Que podemos hacer para protegerlo? 
+
+## El ajolote es una de las cosas que mas representan a la cultura mexicana, desde que fue declarado su riego de extinción, se han buscado formas de rescatarlo, hoy en día existen algunas fundaciones o centros de ayuda donde su principal ocupación, es prevalecer la vida de esta especie.
+
+El proceso para establecer canales para el refugio de ajolotes consiste en retirar de ellos la presencia de carpas y tilapias –que se alimentan de los huevos de ajolote-, colocar filtros biológicos y sacos, esto con el fin de que sólo entre agua de buena calidad.
+
+Actualmente, una de las prioridades de los investigadores es observar en estos canales la reproducción y crecimiento de ejemplares experimentales. Con ello se podrá comprender cómo funcionan los refugios y las características en los canales que funcionen mejor. 
+
+![](http://image.posta.com.mx/sites/default/files/showdataservlet_7_70.jpeg)
+
+Una vez cumplido este objetivo se podrá buscar que los ajolotes que todavía existen en el lago vayan a estos refugios para reproducirse. Otro de los objetivos es el poder crear una red de canales para la reproducción y supervivencia con 80 kilómetros de longitud.
+
+Para lograr estos objetivos, el investigador consideró que es fundamental la ayuda de los habitantes de la zona, del Gobierno del Distrito Federal y de la CONAGUA.
+
+También se informó que a finales de años se realizará un nuevo censo de ajolotes en Xochimilco para tener una idea más clara del tiempo que queda para salvara a esta especie de la extinción.
+
+El especialista en conservación y restauración de ecosistemas dulceacuícolas señaló que los mexicanos, y en especial los habitantes de la ciudad tienen la responsabilidad de cuidar del ajolote. Esta especie, dijo, “es parte de nuestro ser mexicano, tan importante como el tequila, la Pirámide del Sol o el Calendario Azteca, por su historia y porque forma parte de la biodiversidad que debemos conservar, señaló.
+
+Sin duda es fundamental lograr salvar esta especie que es parte de nuestra historia y biodiversidad. Incluso, en la Leyenda del Quinto Sol, este animal de la zona lacustre está presente. 
+
+
 
