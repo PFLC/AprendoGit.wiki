@@ -1,0 +1,1 @@
+Esta pagina es creada con el fin de generar información para los oyentes con el propósito de dejar una enseñanza de sistemas operativos 
