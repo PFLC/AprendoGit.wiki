@@ -6,7 +6,7 @@
 
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
-| 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | 😴       | 😴           |
+| 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | https://github.com/PFLC/AprendoGit/wiki/Tema-1:-Segunda-Guerra-Mundial       | 😴           |
 | 2    | Ajolote | Banderas Darlene, Escobedo Yadhira, Lares Andrea Y Vizcarra Angelica       | https://github.com/PFLC/AprendoGit/wiki/Ajolote       | 💯 vinetas faltaron        |
 | 3    | Escuadron 201           | Ramirez Angel, Leon Krishna, Miranda Itzel, Secundino Brian       | 😴           |
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos |  💯 Faltaron viñetas            |
