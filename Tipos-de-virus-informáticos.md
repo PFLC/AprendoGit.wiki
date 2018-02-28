@@ -36,6 +36,7 @@ Los virus fat atacan a la tabla de asignación de archivos, conocida más común
 Este tipo de virus puede ser realmente nocivo, pues puede impedir el acceso a determinadas partes del disco. El problema de esto es que nos pueden vetar el acceso a archivos importantes e incluso dañarlos.
 
 Los daños generados por los virus FAT, pueden llegar a suponer la pérdida de información tanto de pequeños archivos como de grandes directorios.
+
 ![](https://www.mindmeister.com/images/download/29694123)
 
 **MACRO VIRUS O VIRUS DE MACRO**
