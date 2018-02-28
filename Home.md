@@ -9,7 +9,7 @@
 | 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | 😴       | 😴           |
 | 2    | Ajolote | Banderas Darlene, Escobedo Yadhira, Lares Andrea Y Vizcarra Angelica       | https://github.com/PFLC/AprendoGit/wiki/Ajolote       | 💯 vinetas faltaron        |
 | 3    | Escuadron 201           | Ramirez Angel, Leon Krishna, Miranda Itzel, Secundino Brian       | 😴           |
-| 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos | 😴           |
+| 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos |  💯 Faltaron viñetas            |
 | 5    |  |        | 😴       | 😴           |
 | 6    |    antivirus     |     Farias melanie,casillas alexa.,aguirre nayeli,galante nathan   |    https://github.com/PFLC/AprendoGit/wiki/Antivirus       |
 | 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
