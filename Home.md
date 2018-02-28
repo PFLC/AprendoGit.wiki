@@ -9,7 +9,7 @@
 | 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | 😴       | 😴           |
 | 2    | Ajolote | Banderas Darlene, Escobedo Yadhira, Lares Andrea Y Vizcarra Angelica       | 😴       | 😴           |
 | 3    | No tiene Tema | 😴          | 😴       | 😴           |
-| 4    | No tiene Tema | 😴          | 😴       | 😴           |
+| 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         | 😴       | 😴           |
 | 5    | No tiene Tema | 😴          | 😴       | 😴           |
 | 6    | No tiene Tema | 😴          | 😴       | 😴           |
 | 7    | No tiene Tema | 😴          | 😴       | 😴           |
