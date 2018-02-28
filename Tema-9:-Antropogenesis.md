@@ -26,6 +26,8 @@ Gregor Mendel: es el cientifico que decia que cada individuo partia genticamente
 
 Thomas Malthus: pensaba que la escases de recursos hacia que las especies compitieran entre si, para obtenerlos.
 
+![](http://1.bp.blogspot.com/_jpXIK9QxfZA/SQTm1cn9gwI/AAAAAAAAACg/qP1euFebYkU/S1600-R/malthus+de+verdad+verdadero.jpg)
+
 Charles Darwin: se baso en sus estudios de investigacion y concluyo que la evolucion de las especies era obra de la naturaleza y el azar.
 
 Jean-Baptiste de Lamarck: fue quien tuvo más resonancia sobre las distintas especies, llegando a la conclusión de que algunas especies tiene más ventajas que otras para sobrevvir.
