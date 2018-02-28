@@ -27,3 +27,14 @@ Estos fueron los lideres principales del escuadrón 201, los cuales desempeñaro
 
 Este personaje fue el icono del escuadrón su nombre es Pancho Pistolas el cual es un personaje que tiene un sombrero y una pistola en una funda y este fue una inspiración o la imagen representativa del escuadrón.
 
+## Regreso a casa ##
+
+Antes de regresar a México, en el 25 de septiembre, los miembros de la FAEM develaron un monumento a sus compañeros caídos; el monumento fue diseñado por el piloto Miguel Moreno Arreola y fue construido con la ayuda de 10 elementos del escuadrón. El águila que remata el monumento fue realizada por el escultor filipino Tolentino.
+
+El 12 de octubre, el Escuadrón entregó sus aviones al "Grupo de Servicios Aéreos 45" e iniciaron los preparativos para el regreso a México. Los integrantes de la FAEM abordaron el buque Sea Marlin el 23 de octubre, arribando el 13 de noviembre a San Pedro, California, aunque los primeros en llegar a América fueron el coronel Antonio Cárdenas, el Teniente Amadeo Castro Almanza, el Subteniente Guillermo García Ramos y el Subteniente José Luís Pratt Ramos, quienes viajaron por la vía aérea tras entrevistarse en Tokio con el general MacArthur con el fin de agradecer su cooperación con la FAEM.
+
+## Honores para los combatientes ##
+
+Los integrantes de la 'Fuerza Aérea Expedicionaria Mexicana' fueron ascendidos al grado inmediato superior y les fue otorgada la medalla Servicio en el Lejano Oriente, la Legión de Honor de México, la Medalla de la Liberación de la República Filipina con gafete de Recomendación Presidencial, así como las condecoraciones estadounidenses Eficiencia del Ejército, Eficiencia de la Fuerza Aérea, Campaña de Americana, Campaña Asia-Pacífico y Victoria de la Segunda Guerra Mundial. Los pilotos recibieron además la Medalla del Aire y el coronel Cárdenas Rodríguez y el capitán Gaxiola Andrade la Legión al Mérito.
+
+El 22 de noviembre de 2004 el Escuadrón 201 fue condecorado con la Legión de Honor de las Filipinas con el grado de Legionario por la presidente Gloria Macapagal-Arroyo.
