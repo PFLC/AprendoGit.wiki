@@ -22,7 +22,8 @@ teoristas:
 
 teóricos importantes:
 Gregor Mendel: es el cientifico que decia que cada individuo partia genticamente de 0, puede heredar rasgos fisicos mas no habilidades.
-![](https://historia-biografia.com/gregor-johan-mendel/)
+
+![](https://historia-biografia.com/wp-content/uploads/2017/02/Gregor_Mendel_2.jpg)
 
 Thomas Malthus: pensaba que la escases de recursos hacia que las especies compitieran entre si, para obtenerlos.
 
@@ -30,5 +31,9 @@ Thomas Malthus: pensaba que la escases de recursos hacia que las especies compit
 
 Charles Darwin: se baso en sus estudios de investigacion y concluyo que la evolucion de las especies era obra de la naturaleza y el azar.
 
+![](https://www.biografiasyvidas.com/monografia/darwin/fotos/darwin_charles_1.jpg)
+
 Jean-Baptiste de Lamarck: fue quien tuvo más resonancia sobre las distintas especies, llegando a la conclusión de que algunas especies tiene más ventajas que otras para sobrevvir.
+
+![](https://www.biografiasyvidas.com/biografia/l/fotos/lamarck.jpg)
 
