@@ -17,5 +17,5 @@
 | 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | https://github.com/PFLC/AprendoGit/wiki/Tema-9:-Antropogenesis       | 😴           |
 | 10   | hackeo |   Diego Ocaranza, Itzel Gutierrez, Noemi Cobarruvias y Alan Chavez    |   https://github.com/PFLC/AprendoGit/wiki/Hackeo     | 😴           |
 | 11   |GitHub |Avalos Ricardo, Silva Izael, Tellez Javier,Vazquez Kevin|https://github.com/PFLC/AprendoGit/wiki/Tema-11:-Github-wiki| 😴           |
-| 12   | Tipos de Danza | Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania          | 😴 
+| 12   | Tipos de Danza | Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania          |https://github.com/adam-p/markdown-here/compare/master...amolospandashermosos:patch-1
 | 13   | sistemas operativos| mendoza alejandra, medina laisha, alvarez geraldine|https://github.com/PFLC/AprendoGit/wiki/Tema-13:-Sistemas-Operativos  | 😴      
