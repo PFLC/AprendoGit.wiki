@@ -6,7 +6,7 @@
 
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
-| 1    | No tiene Tema | 😴          | 😴       | 😴           |
+| 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | 😴       | 😴           |
 | 2    | No tiene Tema | 😴          | 😴       | 😴           |
 | 3    | No tiene Tema | 😴          | 😴       | 😴           |
 | 4    | No tiene Tema | 😴          | 😴       | 😴           |
