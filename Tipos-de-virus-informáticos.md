@@ -39,6 +39,7 @@ Los daños generados por los virus FAT, pueden llegar a suponer la pérdida de i
 **MACRO VIRUS O VIRUS DE MACRO**
 
 Los macro virus son aquellos que cambian, modifican o sustituyen una macro. Las macros son conjuntos de comandos que utilizan los programas para realizar funciones sencillas, como por ejemplo, abrir un documento. Es decir el programa emplea una macro, o un conjunto de pasos para abrir ese documento.
+
 ![](http://3.bp.blogspot.com/-rD_t1axwA18/U2ph8symo4I/AAAAAAAAAIU/7ghp5sP-Ffk/s1600/computer-virus.jpg)
 
 **VIRUS POLIFÓNICO**
