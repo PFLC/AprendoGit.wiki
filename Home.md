@@ -13,7 +13,7 @@
 | 5    | No tiene Tema | 😴          | 😴       | 😴           |
 | 6    | No tiene Tema | 😴          | 😴       | 😴           |
 | 7    | No tiene Tema | 😴          | 😴       | 😴           |
-| 8    |  Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain    | 😴       | 😴           |
+| 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     | 😴           |
 | 9    | No tiene Tema | 😴          | 😴       | 😴           |
 | 10   | No tiene Tema | 😴          | 😴       | 😴           |
 | 11   | No tiene Tema | 😴          | 😴       | 😴           |
