@@ -12,7 +12,7 @@
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |   URL POR FAVOR   | 😴           |
 | 5    | No tiene Tema | 😴          | 😴       | 😴           |
 | 6    | No tiene Tema | 😴          | 😴       | 😴           |
-| 7    | No tiene Tema | 😴          | 😴       | 😴           |
+| 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     | 😴           |
 | 9    | No tiene Tema | 😴          | 😴       | 😴           |
 | 10   | No tiene Tema | 😴          | 😴       | 😴           |
