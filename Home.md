@@ -17,4 +17,4 @@
 | 9    | No tiene Tema | 😴          | 😴       | 😴           |
 | 10   | No tiene Tema | 😴          | 😴       | 😴           |
 | 11   | No tiene Tema | 😴          | 😴       | 😴           |
-| 12   | No tiene Tema | 😴          | 😴       | 😴           |
+| 12   | tipos de danza |inda nathalia, aquino karen, legorreta kassandra, suarez nathania      | 😴       | 😴           |
