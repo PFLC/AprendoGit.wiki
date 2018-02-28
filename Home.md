@@ -10,7 +10,7 @@
 | 2    | Ajolote | Banderas Darlene, Escobedo Yadhira, Lares Andrea Y Vizcarra Angelica       | https://github.com/PFLC/AprendoGit/wiki/Ajolote       | 💯 vinetas faltaron        |
 | 3    | Escuadron 201           | Ramirez Angel, Leon Krishna, Miranda Itzel, Secundino Brian       | https://github.com/PFLC/AprendoGit/wiki/Escuadr%C3%B3n-201           |
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos |  💯 Faltaron viñetas            |
-| 5    |  |        | 😴       | 😴           |
+| 5    |Embaraco adolescente  |  Paola Gomez Cervera, Estefania Lopez Cossio, Catherine Mendoza Martinez      |  https://github.com/PFLC/AprendoGit/wiki/Embarazo-adolecente.MD      | 😴           |
 | 6    |    antivirus     |     Farias melanie,casillas alexa.,aguirre nayeli,galante nathan   |    https://github.com/PFLC/AprendoGit/wiki/Antivirus       |  💯  
 | 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     |  https://github.com/PFLC/AprendoGit/wiki/Tema-8:-Excel          |
