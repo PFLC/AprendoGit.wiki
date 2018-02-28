@@ -22,6 +22,7 @@ Son virus que solo se activan a través de ciertos hechos preestablecidos, como 
 Los hoax no son virus propiamente dichos y no tienen la capacidad de replicación. Son generalmente emails con información falsa que incentiva a que los usuarios reenvíen estos correos a todos sus contactos. Suelen hablar de temas variados, como desapariciones personales, cuentos o las famosas cadenas de correos.
 Tienen como objetivo sobrecargar el flujo de la información o el sistema o plataforma de correo. Sin embargo, los hoax o bulos están ciertamente en desuso.
 ![](https://lclcarmen1.files.wordpress.com/2013/01/spam1.jpg)
+
 **VIRUS DE ENLACE**
 
 Estos virus cambian simplemente el enlace de los accesos directos de los programas que infectan para que resulte imposible acceder a éstos programas.
