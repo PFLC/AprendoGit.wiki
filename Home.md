@@ -17,4 +17,4 @@
 | 9    | No tiene Tema | 😴          | 😴       | 😴           |
 | 10   | No tiene Tema | 😴          | 😴       | 😴           |
 | 11   | No tiene Tema | 😴          | 😴       | 😴           |
-| 12   | No tiene Tema | 😴          | 😴       | 😴           |
+| 12   | Tipos de Danza | 😴 Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania         | 😴       | 😴           |
