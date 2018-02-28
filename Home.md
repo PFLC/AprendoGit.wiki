@@ -15,6 +15,6 @@
 | 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     | 😴           |
 | 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | 😴       | 😴           |
-| 10   | No tiene Tema | 😴          | 😴       | 😴           |
+| 10   | hackeo |   Diego Ocaranza, Itzel Gutierrez, Noemi Cobarruvias y Alan Chavez    | 😴       | 😴           |
 | 11   |GitHub |Avalos Ricardo, Silva Izael, Tellez Javier,Vazquez Kevin|https://github.com/PFLC/AprendoGit/wiki/GitHUB-wiki.MD | 😴           |
 | 12   | No tiene Tema | 😴          | 😴       | 😴           |
