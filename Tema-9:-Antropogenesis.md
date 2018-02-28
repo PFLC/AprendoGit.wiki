@@ -2,6 +2,8 @@
 
 Es referida al origen o comienzo de la especie humana actual, proviene de dos perspectivas muy distintas. Antiguamente y durante la mayor parte de la historia de la humanidad, la visión mítica y religiosa, la antropología, fue la más aceptada —a pesar de no contar con pruebas físicas , explica en general, el origen del hombre como un acto de voluntad de uno o varios dioses. Sin embargo, gracias al desarrollo de la ciencia se produjo un cambio de visión y actualmente el punto de vista universalmente aceptado es la visión científica que sitúa a la especie humana como una más en la evolución biológica de los organismos vivos de la Tierra, aunque los detalles de este origen y evolución son sujeto de estudio e investigación constante de las múltiples disciplinas científicas partícipes.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Charles_Darwin_01.jpg/1200px-Charles_Darwin_01.jpg)
+
 En la antigüedad las personas tenian religiones politeistas es decir creían en varios dioses al mismo tiempo cada uno era de algo en especifico y lo representaba, creían que la humanidad se habían originado por obra de ellos, que proveníamos de un acto divino, con el paso del tiempo se originaron religiones monoteístas es decir que proveníamos de un solo dios, pero la ciencia la cual a ido incrementando nuestro conocimiento a encontrado pruebas de que el humano en realidad a evolucionado a lo largo del tiempo, aunque solo es una teoría en realidad.
 
 
