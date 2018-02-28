@@ -79,3 +79,41 @@ La entrada de los soviéticos a la guerra desfavoreció completamente a los alem
 Al igual que Reino Unido, Francia declaró la guerra a Alemania después de la invasión a Polonia, luchando contra los alemanes e italianos entre  1939 y los inicios de  1940. Sin embargo, después de la  batalla de Francia, los alemanes invadieron y dominaron la nación, convirtiéndola en un aliado obligado, y aunque en el sur del país se estableció un gobierno autónomo conocido como  Francia de Vichy, los nazis no permitieron alianza entre éste y los británicos. Cabe destacar, que durante la  ocupación alemana de Francia,  Charles de Gaulle  estableció un gobierno en el exilio conocido como  Francia Libre, el cual proporcionaba una minoritaria ayuda a los aliados.
 
 Después de la  batalla de Normandía  y la liberación de  Francia, en el año  1944, los alemanes fueron expulsados del territorio y los franceses volvieron en totalidad al lado de los Aliados, quedándose con ellos hasta el final del conflicto.
+## **Segunda Guerra Mundial**
+**Consecuencias**
+![enter image description here](http://www.guerratotal.com/imagenes/Muertes-segunda-guerra-mundial.jpg)
+La Segunda Guerra Mundial fue uno de los sucesos de la historia más catastróficos; se calcula que la cifra de muertos llego a los 50 millones de personas. A esta cifra hay que sumar las perturbaciones de los prisioneros, las secuelas de los campos de concentración, la desorganización familiar, el hambre y el esfuerzo de adaptación de los soldados vueltos a la vida civil.
+
+También desaparecieron ciudades, vías férreas, carreteras, puentes y plantas industriales, y resultaron afectaron los campos más fértiles.
+
+Además Alemania debió aceptar la rendición incondicional y los aliados dividieron su territorio en cuatro zonas de ocupación (norteamericana, inglesa, francesa y soviética). La ciudad de Berlín, situada en zona rusa, también fue dividida en cuatro zonas de ocupación. El tratado de paz firmado entre los E.E.U.U y algunos de sus aliados con el Japón, no fue suscripto por la U.R.S.S.
+
+Europa perdió el poder global que conservaba de la guerra. Nació una “bipolaridad” del poder encarnado por dos super potencias: E.E.U.U. y U.R.S.S. Algunas monarquías cedieron paso a regímenes republicanos: tales fueron los casos de Italia, Yugoslavia, Albania, Rumanía y Bulgaria. El “mundo comunista “extendió su influencia sobre Europa Oriental y los Balcanes. Se planteó un nuevo conflicto ideológico: por un lado los comunistas y, por otro, las democracias occidentales. Nació la “era nuclear” y, paulatinamente, fue imponiéndose un nuevo “equilibrio del terror”.
+
+**Armas mas potentes**
+## **Boeing B-17**
+![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--FAI2SHWi--/c_scale,fl_progressive,q_80,w_800/c2mqigi9gewmnjoumtqm.jpg)
+También llamado la “fortaleza volante”, comenzó su servicio hacia el año 1937 con la USAAF (Estados Unidos) y la RAF (Reino Unido). El B17 realizó miles de misiones con los aliados y demostró ser uno de los bombarderos más fiables. Las últimas versiones del B-17 incorporaban hasta 13 ametralladoras y carga para 8 mil kg de bombas.
+
+**Granada MK2**
+![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s---Cgh5PpB--/c_scale,fl_progressive,q_80,w_800/tvunuujjzfi0nn34wg58.jpg)
+Se trata de una granada de fragmentación usada por el ejército de Estados Unidos. fue comúnmente conocida como “Pineapple” (piña) por su forma. Pesaba 595 gramos y su carga explosiva era de 57 gramos de TNT. La granada tenía un radio de explosión aproximado de unos 30 metros.
+
+**Subfusil Thompson**
+![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--UrlmAh94--/c_scale,fl_progressive,q_80,w_800/dulxtbtorqd2waerspkb.jpg)
+Fue una de las armas preferidas del ejército estadounidense por su ergonomía, tamaño, fiabilidad y cadencia de tiro en modo automático. Empleaba munición .45 ACP y antes de entrar en el conflicto bélico era el arma preferida de muchos gánster de los años 20 y 30.
+
+ **Obús M101**
+ ![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--DUzPucKj--/c_scale,fl_progressive,q_80,w_800/xmkwyzutklchthwyoems.jpg)
+ utilizado por los aliados en todos los frentes de la contienda. De complexión clásica y robusta, su principal desventaja era el peso excesivo. Aún así era muy fácil de transportar y fiable. El M101 prodia/image/upload/s--rUVbaV8n--/c_scale,fl_progressive,q_80,w_800/rsqvrpqqcsljtf8mf2bo.jpg)
+ Era el lanzacohetes antitanque portátil de los aliados, una de las principales armas de infantería y de las primeras en utilizar el explosivo. Sin duda estamos ante otra de las claves de la victoria aliada, principalmente como herramienta vital para las tropas que se enfrentaban a los tanques alemanes. Un _bazooka_ estándar tenía un alcance de tiro de unos 90 metros. Se produjeron alrededor de medio millón durante la guerra.
+ 
+ **Bomba atómica**￼![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--TbWY3kYG--/c_scale,fl_progressive,q_80,w_800/nsjvw3nyjbuzjrkzcntz.jpg)
+ 
+ Las bombas atómicas lanzadas sobre Hiroshima y Nagasaki en agosto de 1945 mataron a unas 200 mil personas (unas en el acto, otras por la exposición a la radiación). Estados Unidos siempre justificó el uso de las bombas argumentando que, por brutales que fueran, lograrían que el conflicto terminara rápido. Fue la última vez que se utilizó un arma nuclear en combate.ó un arma nuclear en combate.porcionó apoyo a las tropas terrestres a pie y en vehículos y resultó ser un arma vital para los ataques de largo alcance.
+ ## **Bazooka**![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--rUVbaV8n--/c_scale,fl_progressive,q_80,w_800/rsqvrpqqcsljtf8mf2bo.jpg)
+ Era el lanzacohetes antitanque portátil de los aliados, una de las principales armas de infantería y de las primeras en utilizar el explosivo. Sin duda estamos ante otra de las claves de la victoria aliada, principalmente como herramienta vital para las tropas que se enfrentaban a los tanques alemanes. Un _bazooka_ estándar tenía un alcance de tiro de unos 90 metros. Se produjeron alrededor de medio millón durante la guerra.
+ 
+ **Bomba atómica**![enter image description here](https://i.kinja-img.com/gawker-media/image/upload/s--TbWY3kYG--/c_scale,fl_progressive,q_80,w_800/nsjvw3nyjbuzjrkzcntz.jpg)
+ 
+ Las bombas atómicas lanzadas sobre Hiroshima y Nagasaki en agosto de 1945 mataron a unas 200 mil personas (unas en el acto, otras por la exposición a la radiación). Estados Unidos siempre justificó el uso de las bombas argumentando que, por brutales que fueran, lograrían que el conflicto terminara rápido. Fue la última vez que se utilizó un arma nuclear en combate.ó un arma nuclear en combate.
