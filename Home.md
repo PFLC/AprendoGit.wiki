@@ -12,7 +12,7 @@
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos |  💯 Faltaron viñetas            |
 | 5    |Embaraco adolescente  |  Paola Gomez Cervera, Estefania Lopez Cossio, Catherine Mendoza Martinez      |  https://github.com/PFLC/AprendoGit/wiki/Embarazo-adolecente.MD      | 😴           |
 | 6    |    antivirus     |     Farias melanie,casillas alexa.,aguirre nayeli,galante nathan   |    https://github.com/PFLC/AprendoGit/wiki/Antivirus       |  💯  
-| 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          |    https://github.com/PFLC/AprendoGit/wiki/Legalizaci%C3%B3n-de-la-prostitucion.  | 😴           |
+| 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          |      https://github.com/PFLC/AprendoGit/wiki/Legalizaci%C3%B3n-de-la-prostitucion. | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     |  https://github.com/PFLC/AprendoGit/wiki/Tema-8:-Excel          |
 | 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | https://github.com/PFLC/AprendoGit/wiki/Tema-9:-Antropogenesis       | 😴           |
 | 10   | hackeo |   Diego Ocaranza, Itzel Gutierrez, Noemi Cobarruvias y Alan Chavez    |   https://github.com/PFLC/AprendoGit/wiki/Hackeo     | 😴           |
