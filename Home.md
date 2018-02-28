@@ -9,7 +9,7 @@
 | 1    | 2da. Guerra Mundial | Flores Abraham, Arce Jose Antonio, Montalvo Orlando, Verjan Edgar         | 😴       | 😴           |
 | 2    | Ajolote | Banderas Darlene, Escobedo Yadhira, Lares Andrea Y Vizcarra Angelica       | 😴       | 😴           |
 | 3    | Escuadron 201           | Ramirez Angel, Leon Krishna, Miranda Itzel, Secundino Brian       | 😴           |
-| 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |   https://github.com/PFLC/AprendoGit/wiki/_new   | 😴           |
+| 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |   URL POR FAVOR   | 😴           |
 | 5    | No tiene Tema | 😴          | 😴       | 😴           |
 | 6    | No tiene Tema | 😴          | 😴       | 😴           |
 | 7    | No tiene Tema | 😴          | 😴       | 😴           |
