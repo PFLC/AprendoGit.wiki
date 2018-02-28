@@ -14,8 +14,8 @@
 | 6    |    antivirus     | 😴    rarias melanie,casillas alexa.,aguirre nayeli,galante nathan   |    https://github.com/PFLC/AprendoGit/wiki/Antivirus       |
 | 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     |  https://github.com/PFLC/AprendoGit/wiki/Tema-8:-Excel          |
-| 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | 😴       | 😴           |
+| 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | https://github.com/PFLC/AprendoGit/wiki/Tema-9:-Antropogenesis      | 😴           |
 | 10   | hackeo |   Diego Ocaranza, Itzel Gutierrez, Noemi Cobarruvias y Alan Chavez    | 😴       | 😴           |
-| 11   |GitHub |Avalos Ricardo, Silva Izael, Tellez Javier,Vazquez Kevin|https://github.com/PFLC/AprendoGit/wiki/Tema-11:-Github-wiki| 😴           |
+| 11   |GitHub |Avalos Ricardo, Silva Izael, Tellez Javier,Vazquez Kevin|https://github.com/PFLC/AprendoGit/wiki/GitHUB-wiki.MD | 😴           |
 | 12   | Tipos de Danza | Inda Nathalia, Aquino Karen, Legorreta Kassandra, Suarez Nathania          | 😴 
 | 13   | sistemas operativos| mendoza alejandra, medina laisha, alvarez geraldine|https://github.com/PFLC/AprendoGit/wiki/Tema-13:-Sistemas-Operativos  | 😴      
