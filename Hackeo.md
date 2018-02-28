@@ -2,7 +2,9 @@
 
 Si alguno de tus correos sufrió un ataque puede significar que: 
 
--Alguien logró acceder a tu cuenta. Al obtener acceso al FTP (Protocolo de Transferencia de Archivos), los hackers pueden insertar su propio código en tu sitio.
+-Alguien logró acceder a tu cuenta
+***
+. Al obtener acceso al FTP (Protocolo de Transferencia de Archivos), los hackers pueden insertar su propio código en tu sitio.
 
 -Después de conseguir el acceso a tu sitio, introducen código malicioso. Lo que haga el código depende de los objetivos del hacker.
 
