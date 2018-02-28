@@ -4,10 +4,9 @@
 **CLASIFICACIÓN DE VIRUS INFORMÁTICOS EN FUNCIÓN DEL DAÑO QUE GENERAN**
 
 **GUSANO INFORMÁTICO**
-![](https://sistemasoperativosunivia.wordpress.com/2015/04/23/que-es-un-gusano-informatico/)
- (WORM)
-Son malware que se alojan en la memoria del ordenador y se replican sin que el usuario sea consciente de ello. Uno de los problemas generados por este virus es que consumen bastantes recursos del pc o de internet, lo que provoca que tanto el rendimiento del sistema baje mucho o que la velocidad de internet caiga a sus mínimos.
 
+Son malware que se alojan en la memoria del ordenador y se replican sin que el usuario sea consciente de ello. Uno de los problemas generados por este virus es que consumen bastantes recursos del pc o de internet, lo que provoca que tanto el rendimiento del sistema baje mucho o que la velocidad de internet caiga a sus mínimos.
+![](https://sistemasoperativosunivia.files.wordpress.com/2015/04/shutterstock_64041070-converted.jpg)
 **TROYANO O CABALLO DE TROYA**
 ![](https://tecnologiasallimite.com/troyano-como-reconocerlo-y-prevenirlo/)
 Estos virus se esconden en programas legítimos y, una vez que los iniciamos, se ejecutan generando indefensión al equipo. Es decir, afectan a la seguridad del pc, pudiendo dejarlo totalmente indefenso. Aunque el problema de este tipo de virus es que pueden recabar información y enviarla a otros dispositivos. Por ejemplo, pueden recabar contraseñas y enviarlas a otros ordenadores, lo que supone un grave peligro para el usuario.
