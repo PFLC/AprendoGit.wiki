@@ -8,3 +8,5 @@ Es una plataforma de desarrollo colaborativo para alojar proyectos que utiliza e
 * Funcionalidades como si se tratase de una red social, por ejemplo: seguidores;
 * Herramienta para trabajo colaborativo entre programadores.
 * Gestor de proyectos de estilo Kanban
+
+![](https://opensource.com/sites/default/files/styles/image-full-size/public/lead-images/github-universe.jpg)
