@@ -11,7 +11,7 @@
 | 3    | Escuadron 201           | Ramirez Angel, Leon Krishna, Miranda Itzel, Secundino Brian       | 😴           |
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         |    https://github.com/PFLC/AprendoGit/wiki/Tipos-de-virus-inform%C3%A1ticos | 😴           |
 | 5    |  |        | 😴       | 😴           |
-| 6    |         | 😴       |           |
+| 6    |    antivirus     | 😴    rarias melanie,casillas alexa.,aguirre nayeli,galante nathan   |    https://github.com/PFLC/AprendoGit/wiki/Antivirus       |
 | 7    | Prostitución  | Chavez Turijan Rita, Perez Benitez Derek, Zecua Garcia Cesar, Valladares Miranda Jonathan.          | 😴       | 😴           |
 | 8    | Excel    |    Justo Alejandro, Samaniego Yan, Jimenez Rosalio, Martinez Alain     |  https://github.com/PFLC/AprendoGit/wiki/Tema-8:-Excel          |
 | 9    |Antropogenesis | Josue Yauhtentzi, Julian Blas, Enrrique Ibarra, Julissa Rodrigez          | 😴       | 😴           |
