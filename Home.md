@@ -11,7 +11,7 @@
 | 3    | No tiene Tema | 😴          | 😴       | 😴           |
 | 4    | Tipos de virus informáticos| Higareda Lopez Andrea,Blanco Arauz Fernanda, Zamarron Aguilar Thania, Rodriguez Lopez Jair         | 😴       | 😴           |
 | 5    | No tiene Tema | 😴          | 😴       | 😴           |
-| 6    | No tiene Tema | 😴          | 😴       | 😴           |
+| 6    | Excel | Farias Lopez Melanie,Casillas Zarate Alexa,Aguirre Lopez Nayeli,Galante Rosales Nathan          | 😴       | 😴           |
 | 7    | No tiene Tema | 😴          | 😴       | 😴           |
 | 8    | No tiene Tema | 😴          | 😴       | 😴           |
 | 9    | No tiene Tema | 😴          | 😴       | 😴           |
